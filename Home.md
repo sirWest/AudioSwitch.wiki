@@ -1,9 +1,11 @@
-I guess I don't know how to use Github.  I made a few changes that I think are important and wanted to send them for your review.  But the website says there have been no changes and my GitHub app says I don't have permission.  Is there a way to send information to you ... or a simply set of instructions for how to use Github for this purpose?
+##Usage
 
-Thanks!
+* Left-Click shows menu with available output devices, current default is the selected one in the list.
+* Ctrl + Left-Click shows recording devices and allows to switch between them with same behavior.
+* Mouse Scroll changes volume of the current device when the menu is visible.
+* Right-Click opens a menu for settings and exiting.
+* Right-Click on volume track or handle toggles mute - indicator of enabled mute is red highlight around volume handle and tray icon with a white x.
 
-Edit(johyphenel): You might find some hopefully helpful info on the github workflow in the links below :)
-http://stackoverflow.com/questions/14680711/how-to-do-a-github-pull-request
-https://help.github.com/articles/using-pull-requests/
-http://stackoverflow.com/questions/3611256/forking-vs-branching-in-github/3611349#3611349
-http://stackoverflow.com/questions/9257533/what-is-the-difference-between-origin-and-upstream-in-github/9257901#9257901
+***
+
+AudioSwitch is started from several similar projects and developed further to fit my personal vision of the final solution. Here are the sources which are used: 1. http://www.codeproject.com/Articles/18520/Vista-Core-Audio-API-Master-Volume-Control - base library to interface between devices and C#. All copyright notices remain in files but I have removed/modified/optimized a lot of the code in some way. 1. http://hardforum.com/showthread.php?t=1656534 - main start-up ideas and code for the initial GUI. I disassembled the GUI exe to get the initial code for the popup; I hope the original author/OP don't mind ;)
