@@ -3,7 +3,7 @@
 * Left-Click shows menu with available output devices, current default is the selected one in the list.
 * Ctrl + Left-Click shows recording devices and allows to switch between them with same behavior.
 * Mouse Scroll changes volume of the current device when the menu is visible.
-* Right-Click opens a menu for settings and exiting.
+* Left-Click to open Menu, then Right-Click opens a menu for settings and exiting.
 * Right-Click on volume track or handle toggles mute - indicator of enabled mute is red highlight around volume handle and tray icon with a white x.
 
 ***
